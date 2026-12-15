@@ -147,7 +147,8 @@ renderProducts();
 
 function addCart(id){
 let p=products.find(x=>x.id===id);
-cart.push(p);
+cart.push(p); document.getElementById("cart").classList.remove("hidden");
+document.getElementById("cart").scrollIntoView({behavior:"smooth"});
 updateCart();
 alert("Product added to cart!");
 }
